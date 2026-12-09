@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Your Home Concern (Химки) — Демо-концепт</title>
+  <meta name="description" content="Изготовление кухонь, встроенных шкафов, шкафов-купе, гардеробных, тумб и мебели для санузлов по размерам помещения в Химках." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-banner">
+    Демо-концепт, не официальный сайт. Собран на основе открытых данных для владельца бизнеса, удалим по первой просьбе
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="topbar-brand" data-bind="brandName">Your Home Concern</a>
+
+      <nav class="topbar-nav" aria-label="Навигация">
+        <div class="topbar-links">
+          <a href="#about" class="topbar-link">О компании</a>
+          <a href="#why" class="topbar-link">Порядок работы</a>
+          <a href="#categories" class="topbar-link">Направления</a>
+          <a href="#reviews" class="topbar-link" data-reviews-nav>Отзывы</a>
+        </div>
+        <a href="tel:+79109874457" class="topbar-phone" data-bind-tel data-bind="phoneDisplay">Позвонить</a>
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button type="button" class="drawer-close" data-close-drawer aria-label="Закрыть меню">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <line x1="5" y1="5" x2="19" y2="19" />
+        <line x1="19" y1="5" x2="5" y2="19" />
+      </svg>
+    </button>
+    <nav class="mobile-drawer-links" aria-label="Мобильное меню">
+      <a href="#about" data-close-drawer>О компании</a>
+      <a href="#why" data-close-drawer>Порядок работы</a>
+      <a href="#categories" data-close-drawer>Направления</a>
+      <a href="#reviews" data-close-drawer data-reviews-nav>Отзывы</a>
+      <a href="#quoteCard" data-close-drawer>Рассчитать стоимость</a>
+    </nav>
+    <div style="display:flex;flex-direction:column;gap:10px;">
+      <a href="tel:+79109874457" class="btn btn-cream" data-bind-tel data-bind="phoneDisplay">Позвонить</a>
+      <a href="#" class="btn btn-outline-cream" data-bind-wa target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="assets/real/work_08.jpg" alt="Мебель по индивидуальным размерам" id="heroBgImg" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-top">
+          <span class="hero-eyebrow" data-bind="heroTagline"></span>
+          <h1 class="hero-title" data-bind="heroTitle"></h1>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-left-meta">
+            <p class="hero-sub" data-bind="heroSub"></p>
+
+            <a href="#" class="rating-pill" data-bind-maps data-rating-block target="_blank" rel="noopener noreferrer">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#6b4826" aria-hidden="true">
+                <path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9L12 2.5z" />
+              </svg>
+              <span class="rating-score" data-bind="rating"></span>
+              <span class="rating-text">
+                <strong>Рейтинг компании</strong>
+                <span data-bind="reviewsLabel"></span>
+              </span>
+            </a>
+
+            <div class="hero-quick-links">
+              <a href="#" class="quick-chip" data-bind-wa target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+              <a href="#" class="quick-chip" data-bind-tg data-profile-label target="_blank" rel="noopener noreferrer">Открыть профиль</a>
+            </div>
+          </div>
+
+          <div class="quote-card" id="quoteCard">
+            <h2 class="quote-card-title">Рассчитать стоимость</h2>
+            <p class="quote-card-sub">Оставьте контакты — подготовим ориентир по цене под ваши размеры и согласуем детали.</p>
+
+            <form class="quote-form" id="heroQuoteForm" data-lead-form>
+              <div class="field">
+                <label for="qName">Ваше имя *</label>
+                <input id="qName" name="name" type="text" placeholder="Ваше имя" required />
+              </div>
+              <div class="field">
+                <label for="qPhone">Телефон *</label>
+                <input id="qPhone" name="phone" type="tel" placeholder="+7 (9__) ___-__-__" required />
+              </div>
+              <div class="field">
+                <label for="qType">Что нужно изготовить</label>
+                <select id="qType" name="category" data-category-select><option value="Кухни на заказ">Кухни на заказ</option><option value="Встроенные шкафы и шкафы-купе">Встроенные шкафы и шкафы-купе</option><option value="Прихожие и гардеробные">Прихожие и гардеробные</option><option value="Мебель для санузлов">Мебель для санузлов</option></select>
+              </div>
+              <div class="field">
+                <label for="qNote">Размеры или пожелания (если знаете)</label>
+                <textarea id="qNote" name="note" placeholder="Укажите примерные габариты или изделие" data-note-input></textarea>
+              </div>
+              <button type="submit" class="btn btn-espresso" style="width:100%;">Отправить заявку на расчёт</button>
+            </form>
+
+            <div class="quote-result" data-form-result>
+              <strong>Заявка готова к отправке</strong>
+              <p style="margin:0;font-size:0.88rem;" data-result-summary></p>
+              <a href="#" class="btn btn-espresso" data-result-wa target="_blank" rel="noopener noreferrer">Отправить в WhatsApp</a>
+              <a href="#" class="btn btn-outline-cream" style="color:var(--text-dark);border-color:var(--text-dark);" data-result-tg data-profile-label target="_blank" rel="noopener noreferrer">Перейти в профиль</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <h2 class="about-headline fade-rise" data-reveal data-bind="aboutHeadline"></h2>
+          <div class="about-copy fade-rise" data-reveal>
+            <p data-bind="aboutParagraph1"></p>
+            <p data-bind="aboutParagraph2"></p>
+            <a href="#quoteCard" class="btn btn-outline-cream">Узнать цену под ваши размеры</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-light" id="why">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">Подход к работе</span>
+            <h2 class="section-title fade-rise" data-reveal>Этапы заказа</h2>
+          </div>
+          <p class="section-lead" data-bind="whyLead"></p>
+        </div>
+
+        <div class="adv-stack" id="advantagesStack"></div>
+      </div>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">Что изготавливаем</span>
+            <h2 class="section-title fade-rise" data-reveal>Основные направления</h2>
+          </div>
+          <p class="section-lead">Выберите нужное изделие — подставим его в форму расчёта наверху экрана.</p>
+        </div>
+
+        <div class="cat-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <section class="testimonials-band" id="reviews">
+      <div class="container">
+        <div class="section-header-row" style="margin-bottom:36px;">
+          <div>
+            <span class="section-kicker" style="color:var(--bg-cream);">Репутация</span>
+            <h2 class="section-title fade-rise" style="color:var(--bg-milk);" data-reveal>Что отмечают заказчики</h2>
+          </div>
+          <a href="#" class="btn btn-outline-cream" data-bind-maps target="_blank" rel="noopener noreferrer">
+            Открыть карточку на Яндекс Картах
+          </a>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="final-cta-bg">
+        <img src="assets/real/work_05.jpg" alt="Мебель по индивидуальным размерам" id="ctaBgImg" />
+      </div>
+      <div class="final-cta-scrim" aria-hidden="true"></div>
+      <div class="final-cta-content fade-rise" data-reveal>
+        <span class="section-kicker" style="color:var(--bg-cream);margin-bottom:0;" data-bind="ctaEyebrow"></span>
+        <h2 class="final-cta-title" data-bind="ctaTitle"></h2>
+        <div class="final-cta-actions">
+          <a href="#quoteCard" class="btn btn-cream">Перейти к форме расчёта</a>
+          <a href="tel:+79109874457" class="btn btn-outline-cream" data-bind-tel data-bind="phoneDisplay">Позвонить</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <span class="footer-label">Контакты и адрес</span>
+          <p data-bind="address" data-row="address"></p>
+          <p data-bind="workHours" data-row="workHours"></p>
+          <p data-bind="city">Химки</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Разделы</span>
+          <a href="#about">О компании</a>
+          <a href="#why">Порядок работы</a>
+          <a href="#categories">Направления мебели</a>
+          <a href="#reviews" data-reviews-nav>Отзывы</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Связь</span>
+          <a href="tel:+79109874457" data-bind-tel data-bind="phoneDisplay"></a>
+          <a href="#" data-bind-wa target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="#" data-bind-tg data-profile-label target="_blank" rel="noopener noreferrer">Профиль</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-mega-wordmark">
+      <span data-bind="brandName">Your Home Concern</span>
+    </div>
+
+    <div class="container footer-note">
+      <span>Демо-концепт, не официальный сайт. Собран на основе открытых данных для владельца бизнеса</span>
+      <span>Удалим страницу по первой просьбе</span>
+    </div>
+  </footer>
+
+  <div class="mobile-call-bar" aria-label="Быстрые действия">
+    <a href="tel:+79109874457" class="btn btn-cream" data-bind-tel>Позвонить</a>
+    <a href="#quoteCard" class="btn btn-outline-cream">Рассчитать</a>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
